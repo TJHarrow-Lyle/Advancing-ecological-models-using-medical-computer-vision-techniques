@@ -1,1 +1,1 @@
-# Rethinking-computer-vision-models-for-ecological-monitoring-
+# Advancing ecological models using medical computer vision techniques
